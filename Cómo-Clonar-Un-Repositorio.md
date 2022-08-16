@@ -12,4 +12,4 @@
 ### git clone "url del repositorio"
 ![2](https://user-images.githubusercontent.com/94533599/184788828-1e35f5c0-7dbc-4d77-b959-52fdd546db30.jpg)
 
-# LISTO! ya tenemos nuestro repositorio clonado!
+# LISTO! Ya tenemos nuestro repositorio clonado!
